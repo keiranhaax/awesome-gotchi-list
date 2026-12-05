@@ -80,6 +80,7 @@ Tamagotchi-inspired virtual pets across hardware emulation, embedded cyber pets,
 - [TerenceGrover/tamagotchi](https://github.com/TerenceGrover/tamagotchi) - Simulates a physical Tamagotchi-like life on Raspberry Pi with an RGB LED matrix, buttons, and stat-driven events.
 - [tamagotchiClone](https://github.com/ChrisChrisLoLo/tamagotchiClone) - Recreates Tamagotchi-style care in a browser game using JavaScript, Phaser, real-time needs, and save support.
 - [myTamagotchi](https://github.com/john-farina/myTamagotchi) - Offers a clean vanilla JavaScript and CSS web version of classic virtual pet care.
+- [Обжора Жора](https://www.rustore.ru/catalog/app/com.obzhorazhora.game) - Lets Android players tilt their phones to balance food on a spoon and feed a pixel-art virtual pet.
 - [siegerts/tama96](https://github.com/siegerts/tama96) - Runs a 1996-inspired virtual pet across desktop, terminal, and MCP agent surfaces with lifecycle-driven care choices.
 - [cli-pet](https://github.com/depapp/cli-pet) - Feeds a terminal pet from real GitHub activity such as commits and pull requests.
 - [CliWaifuTamagotchi](https://github.com/HenryLoM/CliWaifuTamagotchi) - Adds a customizable ASCII avatar pet to the command line with motivational TUI interactions.
