@@ -76,6 +76,7 @@ Tamagotchi-inspired virtual pets across hardware emulation, embedded cyber pets,
 - [macagotchi-pi](https://github.com/SpaceMonkeyAlfa/macagotchi-pi) - Uses a Raspberry Pi and e-paper display to make a WiFi-scanning pet whose happiness changes as it discovers nearby SSIDs.
 - [wayland-vpets](https://github.com/furudbat/wayland-vpets) - Runs virtual pets as Linux Wayland desktop overlays with support for Tamagotchi, Digimon, Pokemon, and other creature styles.
 - [PetForDesktop](https://github.com/Renardjojo/PetForDesktop) - Provides a Windows desktop pet with Tamagotchi-inspired gameplay and system companion behavior.
+- [catch-me-if-iru-can](https://github.com/ranasrule/catch-me-if-iru-can) - A Siamese desktop pet for Windows and Linux that chases the mouse cursor, sniffs it, naps with Zzz, and scratches the screen while you drag.
 - [Tama96](https://www.tama96.com/) - Presents a cross-platform 1996-inspired virtual pet with desktop, terminal, and AI-agent integration.
 - [TerenceGrover/tamagotchi](https://github.com/TerenceGrover/tamagotchi) - Simulates a physical Tamagotchi-like life on Raspberry Pi with an RGB LED matrix, buttons, and stat-driven events.
 - [tamagotchiClone](https://github.com/ChrisChrisLoLo/tamagotchiClone) - Recreates Tamagotchi-style care in a browser game using JavaScript, Phaser, real-time needs, and save support.
